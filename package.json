@@ -63,7 +63,7 @@
   ],
   "scripts": {
     "prebuild": "rimraf build",
-    "build": "tsc -p tsconfig.build.json",
+    "build:deploy": "tsc -p tsconfig.build.json",
     "build-watch": "clear && tsc-watch -p tsconfig.build.json --noClear --onSuccess 'iobroker restart unifi-network'",
     "watch": "build-adapter ts --watch",
     "prebuild:ts": "rimraf build",
